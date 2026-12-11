@@ -45,11 +45,12 @@ This project presents an interactive Power BI dashboard built using Olympics his
 * Explore gender participation trends
 * Visualize medal distribution patterns
 
-## 👨‍💻 Author
+## Author
 
 **Karan Kumar Chauhan**
 
-**Email - krnchauhan532gmail.com**
+- GitHub: [@coderrzkaran18](https://github.com/coderrzkaran18)
+- LinkedIn: [Karan Chauhan](https://linkedin.com/in/krn18)
 
 
 
