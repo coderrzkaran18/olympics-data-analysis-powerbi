@@ -49,6 +49,7 @@ This project presents an interactive Power BI dashboard built using Olympics his
 
 **Karan Kumar Chauhan**
 
-Aspiring Data Analyst | Power BI | SQL | Excel | Data Visualization
+**Email - krnchauhan532gmail.com**
+
 
 
